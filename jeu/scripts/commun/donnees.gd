@@ -94,6 +94,7 @@ const ORDI := {
 var reglages := {"mode": "bot", "niveau": 1, "graine": 7, "sensibilite": 1.0, "qualite": 1, "echelle": 1, "volume": .8, "plein": 0, "appris": 0, "intro": 0, "didacticiel": false}      # intro : 1 quand l'histoire a déjà été racontée
 
 func _ready() -> void:
+	if OS.has_feature("template"): reglages.plein = 1      # jeu téléchargé : plein écran au premier lancement, quel que soit l'écran
 	var c := ConfigFile.new()
 	if c.load("user://reglages.cfg") == OK:
 		for k in ["niveau", "sensibilite", "qualite", "echelle", "volume", "plein", "appris", "intro"]: reglages[k] = c.get_value("jeu", k, reglages[k])

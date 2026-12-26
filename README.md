@@ -6,13 +6,17 @@ Duel médiéval en 3D à la troisième personne. Deux châteaux, une vallée, au
 
 Au premier lancement, l'histoire se raconte toute seule (trois minutes : une bande dessinée animée, puis un court film). Espace ou Échap passe chaque partie, et « Revoir l'histoire » la rejoue depuis le menu.
 
+![La bande dessinée d'ouverture](docs/captures/histoire_bande_dessinee.jpg)
+
 ## Jouer
 
-```bash
-./jouer.sh
-```
+**[Télécharger le jeu (Windows et Linux, un seul zip)](https://github.com/Samosa-sys/deux-couronnes/releases/latest/download/Deux-Couronnes.zip)**
 
-Ou ouvrir `jeu/project.godot` dans Godot et appuyer sur F5.
+1. Extraire tout le zip.
+2. Windows : double-cliquer sur « Deux Couronnes.exe ». Si Windows affiche « Windows a protégé votre ordinateur », choisir « Informations complémentaires », puis « Exécuter quand même » : le jeu n'a pas de signature payante.
+3. Linux : lancer « Deux Couronnes.x86_64 ».
+
+Il n'y a rien à installer.
 
 **À deux** : l'un choisit « Créer un duel à deux » et donne son code, l'autre choisit « Rejoindre avec un code ». Les deux PC doivent être sur le même réseau ; pour essayer sur un seul PC, lancer le jeu deux fois. Si la connexion échoue entre deux PC, autoriser le port UDP 27415 dans le pare-feu de celui qui crée la partie.
 
@@ -31,6 +35,20 @@ Ou ouvrir `jeu/project.godot` dans Godot et appuyer sur F5.
 | Échap | Pause et réglages |
 
 Si le jeu rame : Réglages, puis Qualité « Légère » et Netteté « 60 % ».
+
+## Lancer depuis les sources
+
+Avec Godot 4.7 installé :
+
+```bash
+./jouer.sh
+```
+
+Ou ouvrir `jeu/project.godot` dans Godot et appuyer sur F5. Pour refaire le zip à télécharger, une fois les modèles d'export de Godot installés :
+
+```bash
+outils/paquet.sh
+```
 
 ## Dossiers
 

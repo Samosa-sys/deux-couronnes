@@ -15,3 +15,7 @@ Thumbs.db
 
 # Originaux Poly Haven (68 Mo) : se retéléchargent avec blender/scripts/telecharger_polyhaven.py
 /blender/polyhaven/
+
+# Python
+__pycache__/
+*.pyc

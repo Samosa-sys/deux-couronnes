@@ -1,0 +1,43 @@
+DEUX COURONNES
+Duel médiéval en 3D. Une vallée, deux châteaux, aucune frontière.
+
+
+LANCER LE JEU
+
+1. Extrais tout le zip (clic droit, puis « Extraire tout »).
+
+2. Windows : double-clique sur « Deux Couronnes.exe ».
+   Si une fenêtre bleue « Windows a protégé votre ordinateur » apparaît, clique
+   sur « Informations complémentaires », puis « Exécuter quand même ».
+   Elle s'affiche parce que le jeu n'a pas de signature payante.
+
+   Linux : lance « Deux Couronnes.x86_64 » (clic droit, « Exécuter comme un
+   programme », ou depuis un terminal).
+
+Il n'y a rien à installer. Il faut un PC de 64 bits avec une carte graphique
+compatible Vulkan ou DirectX 12.
+
+
+DÉBUTER
+
+Choisis « Didacticiel » dans le menu : quatorze courtes leçons.
+Si le jeu rame : Réglages, puis Qualité « Légère » et Netteté « 60 % ».
+
+Z Q S D        Se déplacer (Maj : courir, Espace : sauter, Ctrl : rouler)
+Clic gauche    Frapper        Molette   Coup lourd        Clic droit  Bouclier
+E              Récolter, piller, ouvrir
+1 2 3 4        Étendard, piège, palissade, tour de guet
+Tab  R  T  J   Château, domaine, savoirs, quêtes
+F  H  X        Troupes : suivre, tenir, assaut
+Échap          Pause et réglages
+
+
+JOUER À DEUX
+
+L'un choisit « Créer un duel à deux » et donne son code. L'autre choisit
+« Rejoindre avec un code ». Les deux PC doivent être sur le même réseau (même
+box). Si Windows demande une autorisation pour le réseau, accepte-la.
+
+
+Projet : https://github.com/Samosa-sys/deux-couronnes
+Crédits et licences : dossier « licences ».

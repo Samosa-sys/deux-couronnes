@@ -1,7 +1,5 @@
 # Les deux propositions
 
-Présentation illustrée : https://claude.ai/artifact/JrFzsVX1N916kR3GgrV4Qd
-
 ## Tronc commun
 
 Deux joueurs, deux bases, une carte partagée. Sortir (quêtes, mines) → bâtir → progresser (armée, technologie) → envahir.
