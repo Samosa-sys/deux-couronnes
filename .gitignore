@@ -1,0 +1,17 @@
+# Godot
+.godot/
+*.translation
+export_credentials.cfg
+/exports/
+
+# Blender : sauvegardes automatiques
+*.blend1
+*.blend2
+
+# Système
+.DS_Store
+Thumbs.db
+*~
+
+# Originaux Poly Haven (68 Mo) : se retéléchargent avec blender/scripts/telecharger_polyhaven.py
+/blender/polyhaven/
