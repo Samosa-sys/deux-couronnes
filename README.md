@@ -10,11 +10,18 @@ Au premier lancement, l'histoire se raconte toute seule (trois minutes : une ban
 
 ## Jouer
 
-**[Télécharger le jeu (Windows et Linux, un seul zip)](https://github.com/Samosa-sys/deux-couronnes/releases/latest/download/Deux-Couronnes.zip)**
+| Ordinateur | À télécharger |
+|---|---|
+| Windows | **[Deux-Couronnes.zip](https://github.com/Samosa-sys/deux-couronnes/releases/latest/download/Deux-Couronnes.zip)** (contient aussi la version Linux) |
+| macOS (puce Apple ou Intel) | **[Deux-Couronnes-macOS.zip](https://github.com/Samosa-sys/deux-couronnes/releases/latest/download/Deux-Couronnes-macOS.zip)** |
+| Linux | **[Deux-Couronnes-Linux.zip](https://github.com/Samosa-sys/deux-couronnes/releases/latest/download/Deux-Couronnes-Linux.zip)** |
 
 1. Extraire tout le zip.
-2. Windows : double-cliquer sur « Deux Couronnes.exe ». Si Windows affiche « Windows a protégé votre ordinateur », choisir « Informations complémentaires », puis « Exécuter quand même » : le jeu n'a pas de signature payante.
-3. Linux : lancer « Deux Couronnes.x86_64 ».
+2. **Windows** : double-cliquer sur « Deux Couronnes.exe ». Si Windows affiche « Windows a protégé votre ordinateur », choisir « Informations complémentaires », puis « Exécuter quand même ».
+3. **macOS** : double-cliquer sur « Deux Couronnes ». La première fois, macOS refuse de l'ouvrir : fermer le message, aller dans Réglages Système, « Confidentialité et sécurité », puis cliquer sur « Ouvrir quand même ». Une souris est conseillée.
+4. **Linux** : lancer « Deux Couronnes.x86_64 ».
+
+Ces avertissements viennent de ce que le jeu n'a pas de signature payante. Les versions Windows et macOS n'ont pas encore été essayées sur de vraies machines.
 
 Il n'y a rien à installer.
 
@@ -44,7 +51,7 @@ Avec Godot 4.7 installé :
 ./jouer.sh
 ```
 
-Ou ouvrir `jeu/project.godot` dans Godot et appuyer sur F5. Pour refaire le zip à télécharger, une fois les modèles d'export de Godot installés :
+Ou ouvrir `jeu/project.godot` dans Godot et appuyer sur F5. Pour refaire les zips à télécharger, une fois les modèles d'export de Godot installés :
 
 ```bash
 outils/paquet.sh
